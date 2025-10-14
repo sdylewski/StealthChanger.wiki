@@ -16,17 +16,26 @@ StealthChanger draws from many different projects including [tapchanger](https:/
 The stealthchanger system consists of multiple parts. Some are essential, some have many different options, and some are optional. 
 
 ### Shuttle & Backplate
+<img src="http://github.com/sdylewski/StealthChanger/tree/main/media/shuttle.jpg" align="left" width="200" /><br>
 The shuttle replaces your Voron shuttle with one that has bushings to connect to the backplate of each toolhead
-<picture/gif>
-
+<p>
 ### Toolhead Modular Dock
-- Includes door buffer
+<img src="" align=left width="300">Crossbar
+- Modular Dock
+- Door buffer
 
 ### Electronics and cable management system
 - FannyPack
+- Umbilicals
+
 ### Top Hat
+<picture>
+
 ### XY Offset Calibration Hardware (SexBolt or Nudge)
+Sexbolt, Nudge, or Printed calibration
+
 ### Klipper tool changing software
+KTE
 
 ## Planning
 - Make sure to visit our [Checklist](Checklist)
