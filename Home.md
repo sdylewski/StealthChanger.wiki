@@ -5,17 +5,25 @@
 <table comment="two-column layout"><tr><td width="80%">
 
 ## Stealthchanger Overview
-Stealth Changer is a project to convert a Voron 2.4 printer into one that uses multiple toolheads.
+StealthChanger is a project to convert a Voron 2.4 printer into one that uses multiple toolheads.
 
-Mounting of the toolhead with the shuttle is done by using bushings and pins, with magnets to help create a strong mounting connection for high-speed printing, and uses the same principles as TAP to measure Z offsets.
+Mounting of the toolhead to the shuttle is done by using bushings and pins, with magnets to help create a strong mounting connection for high-speed printing, and uses the same principles as [TAP](https://github.com/VoronDesign/Voron-Tap) to measure Z offsets.
 
-Stealthchanger draws from the tapchanger project. 
+StealthChanger draws from many different projects including [tapchanger](https://github.com/viesturz/tapchanger), and involves the contributions of many people just like you who contribute to make it better. 
 
 - explain what it is
 - related projects, etc. 
 - The stealthchanger system consists of multiple parts. Some are essential, some have many different options, and some are optional.  
 
 ## Stealthchanger Components
+### Shuttle & Backplate
+### Toolhead Modular Dock
+- Includes door buffer
+### Electronics and cable management system
+- FannyPack
+### Top Hat
+### XY Offset Calibration Hardware (SexBolt or Nudge)
+### Klipper tool changing software
 
 ## Documentation Overview
 
