@@ -42,6 +42,7 @@ Currently we support the standard Stealth Burner, Dragon Burner, Rapid Burner, Y
 </td>
 <td valign="top">
 
+## Table of Contents
 1. [Bill of Materials](Bill-of-Materials)
 2. [Docks](Docks)
 3. [Printing](Printing)
