@@ -1,7 +1,7 @@
 # <img src="https://github.com/DraftShift/Stealthchanger/blob/main/media/Stealthchanger_logo.png?raw=true" height="100" align="top" /> StealthChanger
 
 
-<table><tr><td><img src="media/Stealthchanger_logo.png?raw=true" height="100" align="top" align="left" style="height: 100px;" /> </td>
+<table><tr><td><img src="https://github.com/DraftShift/Stealthchanger/blob/main/media/Stealthchanger_logo.png?raw=true" height="100" align="top" align="left" style="height: 100px;" /> </td>
  <td><h1>StealthChanger</h1>
 <em>Tool changing system for Vorons and other front mount printer motion systems.<em>
  </td></tr></table>
