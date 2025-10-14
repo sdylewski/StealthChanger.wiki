@@ -1,15 +1,19 @@
-# <img src="https://github.com/DraftShift/Stealthchanger/blob/main/media/Stealthchanger_logo.png?raw=true" height="100" align="top" /> StealthChanger
+# <img src="https://github.com/DraftShift/Stealthchanger/blob/main/media/Stealthchanger_logo.png?raw=true" height="50" align="top" /> StealthChanger
 
-
-<table><tr><td><img src="https://github.com/DraftShift/Stealthchanger/blob/main/media/Stealthchanger_logo.png?raw=true" height="100" align="top" align="left" style="height: 100px;" /> </td>
- <td><h1>StealthChanger</h1>
 <em>Tool changing system for Vorons and other front mount printer motion systems.<em>
- </td></tr></table>
+
+<table comment="two-column layout"><tr><td width="80%">
 
 ## Stealthchanger Overview
--explain what it is
--related projects, etc. 
--The stealthchanger system consists of multiple parts. Some are essential, some have many different options, and some are optional.  
+Stealth Changer is a project to convert a Voron 2.4 printer into one that uses multiple toolheads.
+
+Mounting of the toolhead with the shuttle is done by using bushings and pins, with magnets to help create a strong mounting connection for high-speed printing, and uses the same principles as TAP to measure Z offsets.
+
+Stealthchanger draws from the tapchanger project. 
+
+- explain what it is
+- related projects, etc. 
+- The stealthchanger system consists of multiple parts. Some are essential, some have many different options, and some are optional.  
 
 ## Stealthchanger Components
 
@@ -53,6 +57,8 @@ Canbus is nearly a requirement. While technically you dont need to do canbus, ge
 
 How are you doing docks? There are a few different ways of doing them, and what you choose is going to influence a lot of things. If you plan on using a stock Voron build, remember that you need to have clearance at the sides of the docks for the front idlers to go beside them. This will also influence number of tools. You also have the option of top rail mounted docks or crossbar docks. Crossbar docks are probably the most stable, as they ultimately can be more stiff. You can also do a crossbar plus topmount for even more rigidity. If you decide to go this route, then you really want to use 2040 extrusions for your front rails. This way you can still use all the stock voron doors/panels etc with the crossbar, as well as not have the idlers hitting the crossbar. Top mounted docks are completely acceptable though, they just have a little more movement to them. As an alternative option the team has created a printable [door buffer](https://github.com/DraftShift/DoorBuffer) that will give you a crossbar without requiremend to replace your current front frame.
 
+</td>
+<td valign="top">
 
 1. [Bill of Materials](Bill-of-Materials)
 2. [Docks](Docks)
@@ -67,3 +73,5 @@ How are you doing docks? There are a few different ways of doing them, and what 
 11. [Contributing & Donating](Contributing-and-Donating)
 12. [Team & Credits](Team-and-Credits)
 13. [Vendors & Kits](Vendors-and-Kits)
+
+</td></tr></table>
