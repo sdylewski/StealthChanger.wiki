@@ -1,5 +1,24 @@
 # <img src="https://github.com/DraftShift/Stealthchanger/blob/main/media/Stealthchanger_logo.png?raw=true" height="100" align="top" /> StealthChanger
 
+
+<table><tr><td><img src="media/Stealthchanger_logo.png?raw=true" height="100" align="top" align="left" style="height: 100px;" /> </td>
+ <td><h1>StealthChanger</h1>
+<em>Tool changing system for Vorons and other front mount printer motion systems.<em>
+ </td></tr></table>
+
+## Stealthchanger Overview
+-explain what it is
+-related projects, etc. 
+-The stealthchanger system consists of multiple parts. Some are essential, some have many different options, and some are optional.  
+
+## Stealthchanger Components
+
+## Documentation Overview
+
+## How to get started
+
+
+
 Stealth Changer is a friction and magnetic fit, 3d printing multiple tool changer for the Voron 2.4 printer.
 
 The purpose of a multiple toolhead changer is to allow for mixed material and mixed color printing without having to manually swap filament or purge filament during the swapping of materials. This allows for faster printing and less wasted filament compared to manual swapping and multi-material units like the ERCF or an AMS system.
